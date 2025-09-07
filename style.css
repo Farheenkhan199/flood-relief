@@ -1,0 +1,396 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 96%;
+  background: rgba(0, 68, 102, 1);
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+nav .menu a { 
+  color: white;
+  text-decoration:underline;
+  margin: 10px;
+  font-weight: bold;
+  font-family:Georgia, 'Times New Roman', Times, serif ;
+}
+
+.hero {
+  background: url('https://t4.ftcdn.net/jpg/04/42/41/65/360_F_442416575_r3gkLWhFIGUiLibM6HmXJX7XYf2bsx9N.jpg');
+  background-repeat: no-repeat ;
+background-position: center;
+background-size: cover;
+
+  height: 650px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  font-style: italic;
+  text-decoration: underline;
+  text-decoration-color: #333;
+}
+
+.hero h1 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+footer {
+  background: #004466;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+.about {
+  padding: 50px;
+  text-align: center;
+  background: #eef6f9;
+  color: #333;
+}
+.about h1 {
+  color: #004466;
+  margin-bottom: 20px;
+  font-size: 36px;
+  text-decoration:underline;
+  text-decoration-color: #333;
+}
+.about p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.areas {
+  padding: 50px;
+  background: #eef6f9;
+  text-align: center;
+}
+.areas h1 {
+  color: #004466;
+  margin-bottom: 40px;
+  font-size: 36px;
+  text-decoration: underline;
+  text-decoration-color: #333;
+}
+.area-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 0 20px;
+}
+.area-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+.area-card h2 {
+  color: #006699;
+  margin-bottom: 10px;
+  text-decoration: underline;
+  text-decoration-color: #333;
+}
+.area-card p {
+  font-size: 16px;
+  color: #333;
+  font-weight: bold;
+}
+#Gilgit
+{
+  width: 100%;
+  height: 220px;
+  border-radius: 10px;
+}
+
+#Chitral {
+   width: 100%;
+  height: 230px;
+  border-radius: 10px;
+}
+
+#Swat {
+   width: 100%;
+  height: 220px;
+  border-radius: 10px;
+}
+ #Hunza {
+   width: 100%;
+  height: 220px;
+  border-radius: 10px;
+
+ }
+
+.impact {
+  padding: 50px;
+  background:  #eef6f9;
+  text-align: center;
+}
+.impact h1 {
+  color: #004466;
+  margin-bottom: 40px;
+  font-size: 36px;
+  text-decoration: underline;
+  text-decoration-color: #333;
+}
+.impact-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 0 20px;
+}
+.impact-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+.impact-card h2 {
+  color: #cc0000;
+    margin-bottom: 10px;
+text-decoration: underline;
+text-decoration-color: #333;
+  }
+.impact-card p {
+  font-size: 16px;
+  color: #333;
+  font-weight: bold;
+}
+
+.support {
+  padding: 50px;
+  background: #eef6f9;
+  text-align: center;
+  
+}
+.support h1 {
+  color: #004466;
+  margin-bottom: 40px;
+  font-size: 36px;
+ text-decoration: underline;
+ text-decoration-color: #333;
+
+}
+.support-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 0 20px;
+}
+.support-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+}
+.support-card h2 {
+  color: #006699;
+  margin-bottom: 15px;
+  text-decoration: underline;
+  text-decoration-color: #333;
+}
+.support-card p {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+  font-weight: bold;
+}
+
+.contact {
+  padding: 50px;
+  /* background: #eef6f9; */
+  text-align: center;
+   padding: 50px;
+   background: url(https://www.pngmart.com/files/16/Help-Support-PNG-File.png);
+     background-repeat: no-repeat ;
+background-position: center;
+background-size: 1000px;
+  
+}
+.contact h1 {
+  color: #004466;
+  margin-bottom: 20px;
+}
+.contact p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #333;
+}
+.contact-form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+.contact-form button {
+  background: #004466;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+.contact-form button:hover {
+  background: #006699;
+}
+.donate {
+  margin-top: 40px;
+}
+.donate .btn {
+  background: #cc0000;
+  padding: 12px 25px;
+  border-radius: 5px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.donate .btn:hover {
+  background: #ff3333;
+}
+
+#iyk a {
+  color: white;
+  text-decoration: none;
+}
+
+#iyk a.active {
+  color: yellow;
+  font-weight: bold;
+}
+
+#ahm {
+  padding-left: 550px;
+}
+
+.menu {
+  text-decoration: underline;
+  text-decoration-color: #ccc;
+}
+
+select {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  font-size: 16px;
+}
+.contact-form textarea{
+  width:100%;
+  box-sizing:border-box;
+  padding:12px;
+  font-size:16px;
+  line-height:1.5;
+  resize: none;  
+  overflow:auto;
+} 
+
+/*  Responsive Design */
+@media (max-width: 1024px) {
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #ahm {
+    padding-left: 0;
+  }
+
+  .menu {
+    margin-top: 10px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .about h1,
+  .areas h1,
+  .impact h1,
+  .support h1,
+  .contact h1 {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .hero {
+    min-height: 400px;
+    padding: 20px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .about,
+  .areas,
+  .impact,
+  .support,
+  .contact {
+    padding: 30px 15px;
+  }
+
+  .area-list,
+  .impact-list,
+  .support-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    flex-direction: column;
+    padding: 8px;
+  }
+
+  .hero {
+    min-height: 300px;
+    font-size: 16px;
+  }
+
+  .hero h1 {
+    font-size: 22px;
+  }
+
+  .about h1,
+  .areas h1,
+  .impact h1,
+  .support h1,
+  .contact h1 {
+    font-size: 22px;
+  }
+
+  .contact-form {
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  .contact-form input,
+  .contact-form textarea {
+    font-size: 14px;
+  }
+}
